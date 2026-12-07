@@ -2,7 +2,7 @@
 
 An immersive cinematic personal portfolio by Dilux Lane, featuring custom WebGL, interactive storytelling and creative technology showcases. Authorized concept adaptation.
 
-Live: https://dilux-lane-cinematic-portfolio.vercel.app
+Live: https://dilux-lane-cinematic-portfolio-zyberlane.vercel.app
 
 ## Highlights
 - Custom WebGL2 scenes, cinematic hero and six thematic creative chapters
