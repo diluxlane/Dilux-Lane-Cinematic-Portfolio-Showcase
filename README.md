@@ -1,6 +1,6 @@
 # Dilux Lane - Cinematic Portfolio
 
-An immersive cinematic personal portfolio by Dilux Lane, featuring custom WebGL, interactive storytelling and creative technology showcases. Authorized concept adaptation.
+An immersive cinematic personal portfolio by Dilux Lane, featuring custom WebGL, interactive storytelling and creative technology showcases. Authorized adaptation.
 
 Live: https://dilux-lane-cinematic-portfolio-zyberlane.vercel.app
 
