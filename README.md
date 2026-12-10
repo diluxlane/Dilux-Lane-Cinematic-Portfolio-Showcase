@@ -4,6 +4,8 @@ An immersive cinematic personal portfolio by Dilux Lane, featuring custom WebGL,
 
 Live: https://dilux-lane-cinematic-portfolio-zyberlane.vercel.app
 
+![Hero](1-cinport-hero.png)
+
 ## Highlights
 - Custom WebGL2 scenes, cinematic hero and six thematic creative chapters
 - Twelve showcase project cards, with a still-image fallback for devices without WebGL
@@ -16,3 +18,4 @@ Vanilla ES modules and WebGL2, static build deployed on Vercel. Source code is p
 Inspired by Gireesh Kumar Reddy. Adapted by Zyberlane.
 
 Presented by Zyberlane.
+
